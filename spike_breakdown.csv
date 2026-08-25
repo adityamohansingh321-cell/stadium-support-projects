@@ -1,0 +1,54 @@
+Event/Match,Issue Category,Ticket Count
+IND vs AUS Final,Refund Request,23
+IND vs AUS Final,Gate Confusion,10
+IND vs AUS Final,Entry Denied,10
+IND vs AUS Final,Overcrowding At Gate,9
+IND vs AUS Final,Event Cancelled/Rescheduled,8
+IND vs AUS Final,Seat Not As Described,7
+IND vs AUS Final,Payment Failed But Charged,6
+IND vs AUS Final,Wrong Ticket Type Issued,5
+IND vs AUS Final,Staff Behaviour Complaint,4
+IND vs AUS Final,App/Website Issue,4
+RCB vs PBKS,Ticket Not Received,3
+DC vs MI,Refund Request,3
+CSK vs KKR,Gate Confusion,2
+IND vs AUS Final,Ticket Not Received,2
+DC vs RR,Seat Not As Described,2
+IND vs AUS Final,Duplicate Booking,2
+MI vs RCB,Seat Not As Described,2
+RCB vs DC,Refund Request,2
+KKR vs GT,Entry Denied,2
+CSK vs SRH,Gate Confusion,1
+CSK vs KKR,Payment Failed But Charged,1
+GT vs LSG,Overcrowding At Gate,1
+GT vs LSG,Gate Confusion,1
+GT vs LSG,Staff Behaviour Complaint,1
+CSK vs SRH,Ticket Not Received,1
+DC vs MI,Wrong Ticket Type Issued,1
+DC vs RR,Entry Denied,1
+DC vs RR,Payment Failed But Charged,1
+GT vs LSG,App/Website Issue,1
+DC vs MI,Entry Denied,1
+CSK vs KKR,Seat Not As Described,1
+CSK vs KKR,Wrong Ticket Type Issued,1
+KKR vs GT,Overcrowding At Gate,1
+KKR vs SRH,Overcrowding At Gate,1
+KKR vs GT,Refund Request,1
+KKR vs GT,Seat Not As Described,1
+KKR vs SRH,Gate Confusion,1
+MI vs CSK,Duplicate Booking,1
+KKR vs SRH,Ticket Not Received,1
+KKR vs SRH,Staff Behaviour Complaint,1
+MI vs CSK,Event Cancelled/Rescheduled,1
+MI vs RCB,Entry Denied,1
+MI vs CSK,Wrong Ticket Type Issued,1
+MI vs RCB,App/Website Issue,1
+MI vs RCB,Duplicate Booking,1
+MI vs RCB,Refund Request,1
+MI vs RCB,Payment Failed But Charged,1
+MI vs RCB,Gate Confusion,1
+MI vs RCB,Staff Behaviour Complaint,1
+MI vs RCB,Wrong Ticket Type Issued,1
+RCB vs DC,Wrong Ticket Type Issued,1
+RCB vs PBKS,App/Website Issue,1
+RCB vs PBKS,Payment Failed But Charged,1

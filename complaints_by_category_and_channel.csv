@@ -1,0 +1,61 @@
+Support Channel,Issue Category,Ticket Count
+Email,App/Website Issue,64
+Email,Duplicate Booking,35
+Email,Entry Denied,92
+Email,Event Cancelled/Rescheduled,54
+Email,Gate Confusion,78
+Email,Overcrowding At Gate,59
+Email,Payment Failed But Charged,61
+Email,Refund Request,173
+Email,Seat Not As Described,101
+Email,Staff Behaviour Complaint,39
+Email,Ticket Not Received,63
+Email,Wrong Ticket Type Issued,33
+Helpdesk Counter,App/Website Issue,58
+Helpdesk Counter,Duplicate Booking,49
+Helpdesk Counter,Entry Denied,91
+Helpdesk Counter,Event Cancelled/Rescheduled,43
+Helpdesk Counter,Gate Confusion,94
+Helpdesk Counter,Overcrowding At Gate,77
+Helpdesk Counter,Payment Failed But Charged,63
+Helpdesk Counter,Refund Request,146
+Helpdesk Counter,Seat Not As Described,117
+Helpdesk Counter,Staff Behaviour Complaint,40
+Helpdesk Counter,Ticket Not Received,50
+Helpdesk Counter,Wrong Ticket Type Issued,31
+Live Chat,App/Website Issue,64
+Live Chat,Duplicate Booking,38
+Live Chat,Entry Denied,95
+Live Chat,Event Cancelled/Rescheduled,50
+Live Chat,Gate Confusion,72
+Live Chat,Overcrowding At Gate,70
+Live Chat,Payment Failed But Charged,54
+Live Chat,Refund Request,154
+Live Chat,Seat Not As Described,85
+Live Chat,Staff Behaviour Complaint,35
+Live Chat,Ticket Not Received,56
+Live Chat,Wrong Ticket Type Issued,35
+Phone,App/Website Issue,64
+Phone,Duplicate Booking,55
+Phone,Entry Denied,83
+Phone,Event Cancelled/Rescheduled,35
+Phone,Gate Confusion,84
+Phone,Overcrowding At Gate,57
+Phone,Payment Failed But Charged,56
+Phone,Refund Request,140
+Phone,Seat Not As Described,98
+Phone,Staff Behaviour Complaint,24
+Phone,Ticket Not Received,75
+Phone,Wrong Ticket Type Issued,39
+Social Media,App/Website Issue,67
+Social Media,Duplicate Booking,38
+Social Media,Entry Denied,91
+Social Media,Event Cancelled/Rescheduled,56
+Social Media,Gate Confusion,82
+Social Media,Overcrowding At Gate,73
+Social Media,Payment Failed But Charged,58
+Social Media,Refund Request,158
+Social Media,Seat Not As Described,100
+Social Media,Staff Behaviour Complaint,40
+Social Media,Ticket Not Received,67
+Social Media,Wrong Ticket Type Issued,41

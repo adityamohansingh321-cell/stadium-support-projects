@@ -1,0 +1,13 @@
+Issue Category,Tickets_With_Refund,Total_Refund,Avg_Refund_When_Given
+Refund Request,569,2711438.03,4765.27
+Payment Failed But Charged,215,974139.99,4530.88
+Event Cancelled/Rescheduled,190,850654.55,4477.13
+Duplicate Booking,164,727151.29,4433.85
+Entry Denied,18,11584.03,643.56
+Gate Confusion,17,10337.54,608.09
+Seat Not As Described,12,6511.07,542.59
+Overcrowding At Gate,11,6158.37,559.85
+App/Website Issue,10,6070.41,607.04
+Wrong Ticket Type Issued,4,2485.98,621.49
+Ticket Not Received,5,2168.84,433.77
+Staff Behaviour Complaint,3,2046.51,682.17
